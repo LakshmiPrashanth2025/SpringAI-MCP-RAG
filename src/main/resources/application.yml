@@ -1,0 +1,22 @@
+spring:
+
+  # datasource:
+  #   url: jdbc:postgresql://localhost:5432/ai_db
+  #   username: postgres
+  #   password: Candy@01
+  #   driver-class-name: org.postgresql.Driver
+
+  ai:
+    openai:
+      api-key: YOUR_OPENAI_API_KEY
+
+    # vectorstore:
+    #   pgvector:
+    #     initialize-schema: true
+
+    mcp:
+      client:
+        enabled: true
+
+server:
+  port: 8080
